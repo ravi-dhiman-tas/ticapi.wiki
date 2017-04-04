@@ -1,6 +1,6 @@
 ## Task Schema
 
-`taskSchema = mongoose.Schema({
+`taskSchema = {
     seq: {
         type: Number,
         default: 0
@@ -32,13 +32,13 @@
         type: Date,
         default: Date.now
     }
-})`
+}`
 
 ***
 
 ## Project Schema
 
-`projectSchema = mongoose.Schema({
+`projectSchema = {
     name: {
         type: String,
         required: true
